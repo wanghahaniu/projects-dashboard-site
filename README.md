@@ -7,10 +7,12 @@
 - [黑天鹅分析引擎](https://wanghahaniu.github.io/blackswan/) · [查看源码](https://github.com/wanghahaniu/blackswan)
 - [事实核查引擎](https://wanghahaniu.github.io/factcheck/) · [查看源码](https://github.com/wanghahaniu/factcheck)
 - [K线行情智能归因与宏观推演系统](https://wanghahaniu.github.io/kline-attribution-site/) · [查看源码](https://github.com/wanghahaniu/kline-attribution-site)
-- [DeepSeek Harness](http://127.0.0.1:3080/) · 本地服务，无公开源码入口
-- [橙子API](https://open.hitick.top/) · 在线 API 服务
-- [美伊局势日报](https://wanghahaniu.github.io/us-iran-daily/) · 每日局势简报
+- [Gemini](https://gemini.google.com/app) · Google AI 对话助手
+- [期研 · 观点库](https://121.199.171.145/dashboards) · 公司内部期货研究观点库
+- [数联OS](https://www.shulianos.com/) · 期货投研平台
 - [期货信号看板](http://110.42.220.207:8000/#bu2610) · 期货行情与交易信号
+- [期货强度 · 市场工作台](http://110.42.220.207:18765/) · QSD 强度指标实时排行榜
+- [纳斯达克排行榜](http://110.42.235.192:8081/) · 纳斯达克个股涨跌与强度排行
 
 ## 本地预览
 
