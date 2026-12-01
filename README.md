@@ -4,12 +4,12 @@
 
 ## 已收录网站
 
+- [Hermes 研究工作台](https://124.221.239.74/) · 每日研究工作台与研究日报
+- [Hermes 期货研究](https://124.221.239.74/futures/) · Hermes 期货研究日报与复盘专栏
 - [黑天鹅分析引擎](https://wanghahaniu.github.io/blackswan/) · [查看源码](https://github.com/wanghahaniu/blackswan)
 - [事实核查引擎](https://wanghahaniu.github.io/factcheck/) · [查看源码](https://github.com/wanghahaniu/factcheck)
 - [K线行情智能归因与宏观推演系统](https://wanghahaniu.github.io/kline-attribution-site/) · [查看源码](https://github.com/wanghahaniu/kline-attribution-site)
-- [Gemini](https://gemini.google.com/app) · Google AI 对话助手
 - [期研 · 观点库](https://121.199.171.145/dashboards) · 公司内部期货研究观点库
-- [数联OS](https://www.shulianos.com/) · 期货投研平台
 - [期货信号看板](http://110.42.220.207:8000/#bu2610) · 期货行情与交易信号
 - [期货强度 · 市场工作台](http://110.42.220.207:18765/) · QSD 强度指标实时排行榜
 - [纳斯达克排行榜](http://110.42.235.192:8081/) · 纳斯达克个股涨跌与强度排行
